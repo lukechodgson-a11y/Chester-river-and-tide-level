@@ -1,0 +1,9 @@
+{
+  "name": "NRW Dee",
+  "short_name": "Dee",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a84ff",
+  "icons": []
+}
